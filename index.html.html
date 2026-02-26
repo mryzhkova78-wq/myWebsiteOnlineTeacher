@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учи английский легко</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Comic Neue', cursive;
+            background: linear-gradient(135deg, #ffeb3b, #ff4081, #00e5ff);
+            color: #222;
+        }
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 6px solid #ffeb3b;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-frame {
+            width: 60px;
+            height: 60px;
+            border: 4px solid #fff;
+            border-radius: 8px;
+            background: repeating-linear-gradient(
+                45deg,
+                #ff4081,
+                #ff4081 10px,
+                #ffeb3b 10px,
+                #ffeb3b 20px
+            );
+        }
+
+        h1 {
+            font-size: 28px;
+            text-shadow: 3px 3px #ff4081;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            padding: 8px 14px;
+            border: 3px solid #fff;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #ffeb3b;
+            color: #111;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px #00e5ff;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            border: 4px solid #111;
+            box-shadow: 6px 6px #ff4081;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #00e5ff;
+            color: #111;
+            border: 4px solid #111;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #ffeb3b;
+        }
+
+        footer {
+            background: #111;
+            color: #fff;
+            padding: 40px 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border-radius: 8px;
+            border: 3px solid #111;
+            font-family: 'Comic Neue', cursive;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-frame"></div>
+        <h1>Учи английский легко</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#about">О себе</a></li>
+            <li><a href="#services">Что я предлагаю</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>О себе</h2>
+    <div class="card">
+        <h3>Образование</h3>
+        <p><strong>Рыжкова Марта Константиновна</strong></p>
+        <p>1998–2003 — Камчатский педагогический университет</p>
+    </div>
+    <div class="card">
+        <h3>Навыки и компетенции</h3>
+        <ul>
+            <li>Подготовка к ОГЭ и ЕГЭ</li>
+            <li>Разговорный английский через язык сериалов</li>
+            <li>Использование современных методик</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3>Достижения</h3>
+        <ul>
+            <li>Cambridge Certificate, C1 Advanced (2024)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Что я предлагаю</h2>
+    <div class="card">
+        <p>📚 Индивидуальные занятия по английскому языку</p>
+        <p>🎓 Подготовка к экзаменам (ОГЭ, ЕГЭ, международные экзамены)</p>
+        <p>🎤 Разговорные клубы и мастер-классы</p>
+    </div>
+    <a href="#contact" class="button">Записаться бесплатно</a>
+</section>
+
+<section id="reviews">
+    <h2>Отзывы</h2>
+    <div class="card">
+        <p>«Отличный преподаватель! Ребенок стал уверенно говорить на английском.»</p>
+    </div>
+    <div class="card">
+        <p>«Подготовились к экзамену за 6 месяцев и получили высокий балл!»</p>
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>Контакты</h2>
+    <p>📞 Телефон: +7 (916) 034-48-92</p>
+    <p>📧 Email: carnation2000@mail.ru</p>
+    <p>💬 Telegram: @martaship</p>
+
+    <form>
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Ваш email" required>
+        <textarea rows="4" placeholder="Ваше сообщение"></textarea>
+        <button type="submit" class="button">Отправить</button>
+    </form>
+</footer>
+
+</body>
+</html>
